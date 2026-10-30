@@ -1,4 +1,4 @@
-import { getElement } from "./components/dom";
+import { createCard, getElement } from "./components/dom";
 import { products } from "./services/products";
 
 
@@ -13,15 +13,23 @@ divProducts.append(h1Product);
 
 // un li con todos los productos que tengo
 
-const list = getElement("#student-list", HTMLUListElement);
+const listProduct = document.createElement("ul");
+
+// for (const product of products) {
+//
+//   const liProduct = document.createElement("li")
+//   liProduct.textContent = `Nombre: ${product.name} - Precio: ${product.price} - Stock: ${product.stock}`
+//
+//   listProduct.append(liProduct);
+//
+// }
 
 for (const product of products) {
 
-  const liProduct = document.createElement("li")
-  liProduct.textContent = `Nombre: ${product.name} - Precio: ${product.price} - Stock: ${product.stock}`
-
-  list.append(liProduct);
+  listProduct.append(createCard(product))
 
 }
+
+divProducts.append(listProduct);
 
 
