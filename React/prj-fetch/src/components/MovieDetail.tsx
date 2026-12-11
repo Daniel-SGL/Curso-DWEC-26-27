@@ -23,7 +23,7 @@ function MovieDetail({ id, onClose }: MovieDetailProps) {
   }, [id]);
 
   return (
-    <aside className="space-y-5">
+    <aside className="max-w-4xl space-y-5">
       <button
         type="button"
         onClick={onClose}

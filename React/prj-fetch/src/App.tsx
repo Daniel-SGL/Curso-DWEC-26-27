@@ -41,8 +41,8 @@ function App() {
 
   return (
     <div className="min-h-dvh bg-zinc-950 bg-[radial-gradient(ellipse_at_top,rgba(245,158,11,0.12),transparent_38rem)] text-zinc-100">
-      <main className="mx-auto max-w-4xl px-5 pt-10 pb-16 sm:px-8 sm:pt-16">
-        <h1 className="mb-8 text-5xl font-black tracking-tighter text-amber-50 after:mt-4 after:block after:h-1 after:w-12 after:rounded-full after:bg-amber-400 sm:mb-10 sm:text-7xl">
+      <main className="mx-auto max-w-[100rem] px-3 pt-6 pb-12 sm:px-6 sm:pt-8 lg:px-8">
+        <h1 className="mb-5 text-4xl font-black tracking-tighter text-amber-50 after:mt-2 after:block after:h-1 after:w-10 after:rounded-full after:bg-amber-400 sm:mb-6 sm:text-5xl">
           Cartelera
         </h1>
         {loading && (

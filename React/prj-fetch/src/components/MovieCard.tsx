@@ -9,7 +9,7 @@ type MovieCardProps = {
 
 function MovieCard({ movie, onSelect, onDelete }: MovieCardProps) {
   return (
-    <li className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-xl shadow-black/25 transition-colors hover:border-amber-400/40">
+    <li className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-white/10 bg-zinc-900 shadow-md shadow-black/25 transition-colors hover:border-amber-400/40">
       <button
         onClick={() => onSelect(movie.id)}
         className="group flex w-full flex-1 cursor-pointer flex-col overflow-hidden text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-amber-400"
@@ -20,25 +20,25 @@ function MovieCard({ movie, onSelect, onDelete }: MovieCardProps) {
             alt="Pelis"
             width={300}
             height={450}
-            className="mx-auto aspect-2/3 h-auto w-full max-w-80 object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105"
+            className="aspect-2/3 h-auto w-full object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105"
           />
         </div>
 
-        <div className="w-full p-5">
-          <h3 className="text-xl font-bold tracking-tight text-zinc-100 [overflow-wrap:anywhere] group-hover:text-amber-200">
+        <div className="w-full p-2.5">
+          <h3 className="text-sm leading-snug font-bold text-zinc-100 [overflow-wrap:anywhere] group-hover:text-amber-200">
             {movie.title}
           </h3>
-          <p className="mt-1 text-sm font-medium text-amber-200/85 tabular-nums">
+          <p className="mt-1 text-xs font-medium text-amber-200/85 tabular-nums">
             {movie.release_date.slice(0, 4)} --- {movie.vote_average.toFixed(1)}
           </p>
         </div>
       </button>
-      <div className="flex justify-end border-t border-white/10 px-5 py-3">
+      <div className="flex justify-end border-t border-white/10 px-2.5 py-1.5">
         <button
           type="button"
           onClick={() => onDelete(movie.id)}
           aria-label={`Eliminar ${movie.title} de la lista`}
-          className="cursor-pointer rounded-lg border border-rose-400/30 px-3 py-2 text-sm font-semibold text-rose-200 transition-colors hover:bg-rose-400/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-400"
+          className="min-h-8 cursor-pointer rounded-md border border-rose-400/30 px-2.5 py-1 text-xs font-semibold text-rose-200 transition-colors hover:bg-rose-400/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-400"
         >
           Eliminar
         </button>
