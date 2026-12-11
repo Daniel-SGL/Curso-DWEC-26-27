@@ -1,3 +1,5 @@
+import "./App.css";
+
 /*
  * Promesas:
  * Tienen tres estados:
