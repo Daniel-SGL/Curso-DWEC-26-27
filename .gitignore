@@ -1,0 +1,11 @@
+# Dependencias y salidas de compilación
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Configuración local
+.env
+.env.*
+!.env.example
+!.env.*.example
