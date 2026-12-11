@@ -1,51 +1,74 @@
-# Desarrollo Web en Entorno Cliente · Curso 2026–2027
+<div align="center">
 
-Repositorio de [Daniel-SGL](https://github.com/Daniel-SGL) para el módulo de Desarrollo Web en Entorno Cliente (DWEC). Recoge los apuntes, ejercicios y proyectos del curso: desde los primeros ejemplos con JavaScript hasta aplicaciones con TypeScript, React y consumo de una API.
+# 💻 Desarrollo Web en Entorno Cliente
+
+**DWEC · Curso 2026–2027 · [Daniel-SGL](https://github.com/Daniel-SGL)**
+
+De los primeros ejercicios con JavaScript a una cartelera en React que consume una API.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
+[Apuntes y ejercicios](#apuntes-y-ejercicios) · [TypeScript](#proyectos-con-typescript) · [React](#proyectos-con-react) · [Examen](#examen-modelo-a) · [Cómo empezar](#cómo-empezar)
+
+</div>
+
+---
 
 ## Apuntes y ejercicios
 
-| Carpeta | Contenido |
-| --- | --- |
-| [`apuntes/00_tema_introduccion`](apuntes/00_tema_introduccion/) | Fundamentos de JavaScript: tipos, variables, comparaciones y condicionales. |
-| [`apuntes/01_entorno_vite`](apuntes/01_entorno_vite/) | Primer proyecto con Vite y ejemplos de JavaScript en el navegador. |
-| [`apuntes/02_array_y_estructuras`](apuntes/02_array_y_estructuras/) | Ejercicios de arrays y estructuras de datos con TypeScript. |
-| [`ejercicios/01-bucles`](ejercicios/01-bucles/) | Prácticas de bucles organizadas en funciones auxiliares. |
-| [`ejercicios/repaso-01-02`](ejercicios/repaso-01-02/) | Diez ejercicios para repasar los dos primeros bloques. |
+| Paso | Material | Qué se practica |
+| :---: | --- | --- |
+| **01** | [Introducción a JavaScript](apuntes/00_tema_introduccion/) | Variables, tipos, comparaciones y condicionales. |
+| **02** | [Primer entorno con Vite](apuntes/01_entorno_vite/) | Ejecutar JavaScript en el navegador con un servidor de desarrollo. |
+| **03** | [Arrays y estructuras](apuntes/02_array_y_estructuras/) | Trabajar con colecciones de datos en TypeScript. |
+| **04** | [Bucles](ejercicios/01-bucles/) | Resolver ejercicios con bucles y funciones auxiliares. |
+| **05** | [Repaso 01–02](ejercicios/repaso-01-02/) | Diez ejercicios para repasar los dos primeros bloques. |
 
 ## Proyectos con TypeScript
 
-| Proyecto | Contenido |
+| Proyecto | Qué encontrarás |
 | --- | --- |
-| [`tienda`](proyectos/tienda/) | Ejercicios sobre un catálogo de productos: filtros, búsquedas, precios, existencias y carrito. Incluye prácticas de DOM, colecciones y una lista de tareas. |
-| [`notas`](proyectos/notas/) | Prácticas de manipulación del DOM, componentes reutilizables y tratamiento de notas de estudiantes. |
-| [`test-examen1`](proyectos/test-examen1/) | Simulacro con un catálogo de productos; incluye dos versiones del archivo principal. |
-| [`test-examen-v4`](proyectos/test-examen-v4-inicio/test-examen-v4/) | Material de partida para una biblioteca de libros, con portadas y almacenamiento local. |
+| 🛒 [Tienda](proyectos/tienda/) | Catálogo de productos, filtros, precios, existencias y carrito. Incluye ejercicios de DOM y una lista de tareas. |
+| 📝 [Notas](proyectos/notas/) | Manipulación del DOM, componentes reutilizables y tratamiento de notas de estudiantes. |
+| 📦 [Test de examen 1](proyectos/test-examen1/) | Simulacro con un catálogo de productos y dos versiones del archivo principal. |
+| 📚 [Test de examen v4](proyectos/test-examen-v4-inicio/test-examen-v4/) | Proyecto inicial de una biblioteca de libros con portadas y almacenamiento local. |
 
 ## Proyectos con React
 
-| Proyecto | Contenido |
+| Proyecto | Qué encontrarás |
 | --- | --- |
-| [`prj-basic1`](React/prj-basic1/) | Cartelera con datos locales para practicar JSX, componentes y props. |
-| [`prj-basic2`](React/prj-basic2/) | Contador para practicar estado y eventos. |
-| [`prj-basic3`](React/prj-basic3/) | Ejemplos de formularios, pantalla de acceso y componentes de tareas. |
-| [`prj-tareas`](React/prj-tareas/) | Proyecto en desarrollo con cabecera y un componente de tablero de tareas. |
-| [`prj-fetch`](React/prj-fetch/) | Cartelera que consume una API con `fetch`. Incluye estados de carga y error, eliminación del listado en memoria y una vista de detalle con sinopsis. La interfaz está estilizada con Tailwind CSS y se adapta a móvil y escritorio. |
+| 🎞️ [`prj-basic1`](React/prj-basic1/) | Cartelera con datos locales para practicar JSX, componentes y props. |
+| 🔢 [`prj-basic2`](React/prj-basic2/) | Contador para practicar estado y eventos. |
+| 🧩 [`prj-basic3`](React/prj-basic3/) | Ejemplos de formularios, pantalla de acceso y componentes de tareas. |
+| ✅ [`prj-tareas`](React/prj-tareas/) | Cabecera y componente de tablero de tareas en desarrollo. |
+| 🍿 [`prj-fetch`](React/prj-fetch/) | Cartelera conectada a una API y estilizada con Tailwind CSS. |
 
-### API de `prj-fetch`
+### 🍿 En detalle: la cartelera
 
-La aplicación consulta `GET /api/movies` para el listado y `GET /api/movies/:id` para el detalle. El servidor no está incluido en el repositorio. La URL base se define en [`src/services/moviesApi.ts`](React/prj-fetch/src/services/moviesApi.ts) y apunta a una red local: si no tienes acceso a ella, necesitarás una API compatible y cambiar esa URL. El formulario del buscador aún no filtra el listado.
+1. **Cargar películas:** consulta `GET /api/movies` y muestra un indicador de carga o un mensaje de error.
+2. **Abrir una ficha:** consulta `GET /api/movies/:id` y muestra el cartel, el año, la nota y la sinopsis.
+3. **Eliminar del listado:** quita la película de la vista, sin modificar los datos del servidor.
+
+La interfaz se adapta a móvil y escritorio. El formulario de búsqueda es visual: todavía no filtra el listado.
+
+> [!IMPORTANT]
+> La API no está incluida en el repositorio. La URL base de [`moviesApi.ts`](React/prj-fetch/src/services/moviesApi.ts) apunta a una red local. Si no tienes acceso a ella, necesitarás una API compatible y cambiar esa URL.
 
 ## Examen modelo A
 
-El ejercicio está planteado como una aplicación de rutas de senderismo. Se conserva tanto el punto de partida como la versión trabajada:
+🥾 **Rutas de senderismo.** El repositorio conserva el punto de partida y la versión trabajada para poder compararlos.
 
-- [Proyecto inicial](examen-modelo-A-inicio/Examen/)
-- [Versión trabajada](examen-modelo-A/examen-modelo-A-inicio/Examen/)
-- [Material comprimido (`.zip`)](examen-modelo-A.zip)
+[📂 Proyecto inicial](examen-modelo-A-inicio/Examen/) · [🛠️ Versión trabajada](examen-modelo-A/examen-modelo-A-inicio/Examen/) · [📦 Descargar ZIP](examen-modelo-A.zip)
 
-## Cómo ejecutar los proyectos
+## Cómo empezar
 
-Necesitas Git, npm y una versión de Node.js compatible con Vite 8. Se recomienda Node.js 24 LTS. Cada proyecto tiene su propio `package.json`: instala las dependencias desde su carpeta, no desde la raíz.
+**Requisitos:** Git, npm y una versión de Node.js compatible con Vite 8 (se recomienda Node.js 24 LTS).
+
+Para arrancar la cartelera:
 
 ```bash
 git clone https://github.com/Daniel-SGL/Curso-DWEC-26-27.git
@@ -54,14 +77,18 @@ npm ci
 npm run dev
 ```
 
-Abre la URL que muestre Vite en la terminal. Cambia `React/prj-fetch` por la carpeta del proyecto que quieras arrancar. Para generar una compilación de producción, usa `npm run build`; en los proyectos de React, `npm run lint` ejecuta ESLint.
+Abre la URL que Vite indique en la terminal. Para probar otro proyecto, cambia `React/prj-fetch` por su carpeta: cada proyecto tiene su propio `package.json`.
 
-Los ejemplos de introducción a JavaScript no usan Vite. Desde la raíz del repositorio, ejecútalos con `node apuntes/00_tema_introduccion/ejercicio1.js`.
+| Comando | Para qué sirve |
+| --- | --- |
+| `npm run dev` | Inicia el servidor de desarrollo de Vite. |
+| `npm run build` | Genera la compilación de producción. |
+| `npm run lint` | Ejecuta ESLint en los proyectos de React. |
+| `node apuntes/00_tema_introduccion/ejercicio1.js` | Ejecuta el primer ejercicio de JavaScript desde la raíz, sin Vite. |
 
-### Estado de las prácticas
+> [!NOTE]
+> Algunas prácticas siguen en desarrollo. En la última revisión, `prj-basic2`, `prj-basic3`, `prj-tareas`, `notas` y `test-examen1` presentaban errores de TypeScript al compilar.
 
-Algunas prácticas se conservan en desarrollo. En la última revisión, `prj-basic2`, `prj-basic3`, `prj-tareas`, `notas` y `test-examen1` presentaban errores de TypeScript al ejecutar `npm run build`.
+---
 
-## Licencia
-
-Consulta la [licencia GNU GPL v3](LICENSE) del repositorio.
+[Licencia GNU GPL v3](LICENSE)
