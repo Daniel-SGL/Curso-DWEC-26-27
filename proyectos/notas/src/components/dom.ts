@@ -31,3 +31,19 @@ export function createCard(p: Product): HTMLLIElement {
   return li
 
 }
+
+
+// Crear una funcion que genere etiquetas con el texto que le paso como parametro y con un array de clases
+//
+// Crear un contado de clicks usando button y etiqueta
+//
+// Crear un boton para reiniciar el contador
+
+export function createTextSpan(text: string, classArray: []): HTMLSpanElement {
+
+  const span = document.createElement("span")
+  span.classList.add(...classArray)
+  span.textContent = text
+  return span
+
+}
